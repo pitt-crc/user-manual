@@ -22,5 +22,7 @@ Login on ondemand.htc.crc.pitt.edu, start RStudio Server 2026, and select R vers
 
 ![](../_assets/img/bioinformatics/posit5.png)
 
+6. Fill out the form as shown in the figure below. You can find the API key at /vast/bioinformatics/vllm/muse_glimmer_api_key.txt
+
 ![](../_assets/img/bioinformatics/posit6.png)
 
