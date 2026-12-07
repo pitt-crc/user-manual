@@ -26,3 +26,4 @@ Login on ondemand.htc.crc.pitt.edu, start RStudio Server 2026, and select R vers
 
 ![](../_assets/img/bioinformatics/posit6.png)
 
+7. Choose “Sandbox enabled: bash commands run with filesystem and network restrictions”, then change the mode (the hand-wave icon beside it) to Normal. Then you can use Posit Assistant.
