@@ -14,6 +14,8 @@ Login on ondemand.htc.crc.pitt.edu, start RStudio Server 2026, and select R vers
 
 ![](../_assets/img/bioinformatics/posit3.png)
 
+4. Click Configure another provider.
+
 ![](../_assets/img/bioinformatics/posit4.png)
 
 
