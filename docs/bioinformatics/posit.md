@@ -10,6 +10,8 @@ Login on ondemand.htc.crc.pitt.edu, start RStudio Server 2026, and select R vers
 
 ![](../_assets/img/bioinformatics/posit2.png)
 
+3. Click Trust this workspace to begin the installation.
+
 ![](../_assets/img/bioinformatics/posit3.png)
 
 ![](../_assets/img/bioinformatics/posit4.png)
