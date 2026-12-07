@@ -2,8 +2,11 @@
 
 Login on ondemand.htc.crc.pitt.edu, start RStudio Server 2026, and select R version 4.6.0.
 
+1. Click Posit Assistant to open the Posit Assistant pane on the left.
 
 ![](../_assets/img/bioinformatics/posit1.png)
+
+2. Click Install Posit Assistant to begin the installation.
 
 ![](../_assets/img/bioinformatics/posit2.png)
 
