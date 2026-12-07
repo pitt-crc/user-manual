@@ -18,6 +18,7 @@ Login on ondemand.htc.crc.pitt.edu, start RStudio Server 2026, and select R vers
 
 ![](../_assets/img/bioinformatics/posit4.png)
 
+5. Select OpenAI Compatible.
 
 ![](../_assets/img/bioinformatics/posit5.png)
 
