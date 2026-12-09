@@ -59,8 +59,18 @@ Security note: Treat this key like a password. Do not share it or paste it into 
 	
 ![](../_assets/img/bioinformatics/code_server_ai_8.png)
 
+#### Edit the Configuration File
+	1	A JSON configuration file will open automatically.
+	2	Find the url field and change it to the endpoint address shown in the figure.
+	3	Save the file (Ctrl+S / Cmd+S).
+A line listing the local LLM will appear under name. This is the model that will be available in Chat.
+
 ![](../_assets/img/bioinformatics/code_server_ai_9.png)
 
 ![](../_assets/img/bioinformatics/code_server_ai_10.png)
+
+#### Start Chatting
+	1	Open the Chat view.
+	3	Type a prompt and press Enter. You can now chat with the local model.
 
 ![](../_assets/img/bioinformatics/code_server_ai_11.png)
