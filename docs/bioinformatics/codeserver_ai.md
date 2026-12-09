@@ -32,6 +32,13 @@
 
 ![](../_assets/img/bioinformatics/code_server_ai_2.png)
 
+### Step 4: Connect to the Local LLM
+#### Add a Custom Endpoint
+	1	Open the Command Palette (Ctrl+Shift+P on Windows/Linux, Cmd+Shift+P on Mac).
+	2	Search for Manage Language Models and select it.
+	3	Click + Add Models, then choose Custom Endpoint.
+	4	Enter a Group Name of your choice (e.g., CRC Local LLM).
+
 ![](../_assets/img/bioinformatics/code_server_ai_3.png)
 
 ![](../_assets/img/bioinformatics/code_server_ai_4.png)
