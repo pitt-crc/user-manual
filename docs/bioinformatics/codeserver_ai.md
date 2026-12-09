@@ -22,6 +22,14 @@
 
 ![](../_assets/img/bioinformatics/code_server_ai_1.png)
 
+### Step 3: Install the Local Model Provider Extension
+	1	In the Code Server window, open the Extensions view:
+		Click the Extensions icon in the left sidebar, or
+		Press Ctrl+Shift+X (Windows/Linux) or Cmd+Shift+X (Mac)
+	2	In the search box, type Local Model Provider.
+	3	Find the extension in the results and click Install.
+	4	When installation finishes, reload the window if prompted (Reload Window).
+
 ![](../_assets/img/bioinformatics/code_server_ai_2.png)
 
 ![](../_assets/img/bioinformatics/code_server_ai_3.png)
