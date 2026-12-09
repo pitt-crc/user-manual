@@ -47,8 +47,16 @@
 
 ![](../_assets/img/bioinformatics/code_server_ai_6.png)
 
+#### Enter the API Key
+	1	Open the key file on the cluster at: /vast/bioinformatics/vllm/muse_glimmer_api_key.txt
+	2	Copy the key and paste it into the API key prompt.
+Security note: Treat this key like a password. Do not share it or paste it into public places.
+
 ![](../_assets/img/bioinformatics/code_server_ai_7.png)
 
+#### Select the API Type
+	1	When prompted for the API type, select Chat Completions (the Chat Completions API).
+	
 ![](../_assets/img/bioinformatics/code_server_ai_8.png)
 
 ![](../_assets/img/bioinformatics/code_server_ai_9.png)
