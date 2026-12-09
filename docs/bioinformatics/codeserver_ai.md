@@ -1,8 +1,24 @@
-## VS Code Chat
+## Using VS Code Chat through Code Server
 
-Recent updates to VS Code allow you to plug any OpenAI-compatible API directly into the built-in chat window.
+### Prerequisites
+	•	An active Pitt CRC account with access to the HTC cluster
+	•	Pitt VPN connection if you are off campus (check CRC documentation if the login page does not load)
 
-Login on ondemand.htc.crc.pitt.edu, start code server 4.131.0
+### Step 1: Log in to Open OnDemand
+	1	Open your browser and go to https://ondemand.htc.crc.pitt.edu.
+	2	Sign in with your Pitt credentials (username and password, plus Duo/MFA if prompted).
+	3	You will land on the Open OnDemand dashboard.
+  
+### Step 2: Launch Code Server
+	1	In the top menu, click Interactive Apps.
+	2	Select Code Server from the dropdown list.
+	3	On the launch form, choose version 4.131.0 from the version dropdown.
+	4	Fill in the resource request:
+	◦	Number of hours: how long you need the session
+	◦	Cores / memory: enough for your workload
+	5	Click Launch.
+	6	Wait for the session card to change from Queued to Running (this can take a minute or more depending on cluster load).
+	7	Click Connect to Code Server. VS Code opens in a new browser tab.
 
 ![](../_assets/img/bioinformatics/code_server_ai_1.png)
 
