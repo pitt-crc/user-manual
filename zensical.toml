@@ -21,25 +21,6 @@ extra_css = [
   "_assets/css/highlight_getting-started.css",
 ]
 
-# Pages that are built (and searchable) but omitted from *automatically
-# generated* navigation. Because `nav` is defined explicitly below, this
-# setting has no effect on the rendered sidebar; it is kept for parity with
-# mkdocs.yml and as a safeguard if the explicit `nav` is ever removed.
-not_in_nav = """
-getting-started/access_avd.md
-getting-started/access_hipaa.md
-getting-started/upmc_avd.md
-snippets/jupyter-teach.md
-snippets/ondemand-rstudio-gpu.md
-snippets/jupyter-hub.md
-snippets/jupyter-ondemand.md
-snippets/open-ondemand.md
-snippets/psych.md
-snippets/terminal.md
-snippets/viz.md
-snippets/inference-discovery.md
-"""
-
 # ----------------------------------------------------------------------------
 # Navigation
 # ----------------------------------------------------------------------------
@@ -263,9 +244,6 @@ note = 'Thanks for your feedback! Help us improve this page by creating an issue
 
 # ----------------------------------------------------------------------------
 # Plugins
-#
-# Site search is built in and enabled by default, so no `search` entry is
-# needed.
 # ----------------------------------------------------------------------------
 [project.plugins.mkdocstrings]
 
@@ -284,8 +262,7 @@ video_loop = true
 # ----------------------------------------------------------------------------
 # Markdown extensions
 #
-# Note: naming any extension here replaces Zensical's built-in default set, so
-# this list mirrors the extensions that were enabled in mkdocs.yml.
+# Note: naming any extension here replaces Zensical's built-in default set.
 # ----------------------------------------------------------------------------
 [project.markdown_extensions.abbr]
 [project.markdown_extensions.admonition]
@@ -299,7 +276,6 @@ toc_depth = "2-3"
 permalink = true
 
 [project.markdown_extensions.pymdownx.emoji]
-# Zensical ships its own emoji/icon helpers (replacing material.extensions.emoji)
 emoji_index = "zensical.extensions.emoji.twemoji"
 emoji_generator = "zensical.extensions.emoji.to_svg"
 
