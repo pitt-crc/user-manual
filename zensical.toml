@@ -1,0 +1,295 @@
+# ============================================================================
+#
+# Zensical configuration for the CRCD User Manual.
+# Migrated from mkdocs.yml.
+#
+# Read more: https://zensical.org/docs/setup/basics/
+#
+# ============================================================================
+
+[project]
+site_name = "CRCD User Manual"
+site_url = "https://crc-pages.pitt.edu/user-manual/"
+repo_url = "https://github.com/pitt-crc/user-manual"
+copyright = "Copyright &copy; University of Pittsburgh. All rights reserved."
+
+extra_css = [
+  "_assets/css/pitt_colors.css",
+  "_assets/css/stretched_link.css",
+  "_assets/css/highlight_problems.css",
+  "_assets/css/headings.css",
+  "_assets/css/highlight_getting-started.css",
+]
+
+# ----------------------------------------------------------------------------
+# Navigation
+# ----------------------------------------------------------------------------
+nav = [
+  { "User Manual Home" = "index.md" },
+  { "Getting Started" = [
+    "getting-started/index.md",
+    { "Quick Starts" = [
+      { "Your First Job" = "getting-started/quickstart.md" },
+      { "Running Python (OnDemand)" = "getting-started/quickstart-python-ondemand.md" },
+      { "Running R (OnDemand)" = "getting-started/quickstart-r-ondemand.md" },
+    ] },
+    "getting-started/getting-started-step1-account.md",
+    { "Step 2- Login to Access Portals" = [
+      "getting-started/step2/index.md",
+      { "Terminal SSH" = "getting-started/terminal.md" },
+      { "Open OnDemand Web-portal" = "getting-started/open-ondemand.md" },
+      { "Linux Desktop Visualization" = "getting-started/viz.md" },
+      { "JupyterHub on Teach Cluster" = "getting-started/jupyter-teach.md" },
+    ] },
+    { "Step 3- CRCD Ecosystem" = [
+      "getting-started/step3/index.md",
+      { "Discovering Software" = "getting-started/step3/getting-started-step3-software.md" },
+      { "Requesting Resources" = "getting-started/step3/getting-started-step3-resources.md" },
+      { "Managing Jobs" = "getting-started/step3/getting-started-step3-manage-jobs.md" },
+    ] },
+  ] },
+  "keystone/requesting.md",
+  { "Hardware Profiles" = [
+    "hardware_profiles/index.md",
+    { "Compute Clusters" = [
+      { "SMP" = "hardware_profiles/smp.md" },
+      { "HTC" = "hardware_profiles/htc.md" },
+      { "MPI" = "hardware_profiles/mpi.md" },
+      { "GPU" = "hardware_profiles/gpu.md" },
+      { "Teach" = "hardware_profiles/teach.md" },
+    ] },
+    { "Access & Auxiliary Nodes" = [
+      { "Login Nodes" = "hardware_profiles/login.md" },
+      { "Viz" = "hardware_profiles/viz.md" },
+    ] },
+    { "Storage Tiers" = "hardware_profiles/storage.md" },
+  ] },
+  { "Login to Access" = [
+    "web-portals/terminal.md",
+    "web-portals/open-ondemand.md",
+    "web-portals/jupyter-ondemand.md",
+    "web-portals/viz.md",
+    "web-portals/jupyter-hub.md",
+    "web-portals/jupyter-teach.md",
+    "web-portals/jupyterhub-venv.md",
+    "web-portals/psych.md",
+    "web-portals/hugen.md",
+  ] },
+  { "Running Jobs with Slurm" = [
+    "slurm/index.md",
+    { "Interactive Jobs" = "slurm/interactive-jobs.md" },
+    { "Batch Jobs" = "slurm/batch-jobs.md" },
+    { "Service Units" = "slurm/service-units.md" },
+    { "Benchmarking for Allocations" = "slurm/benchmarking.md" },
+    { "Job Limits & QoS" = "slurm/job-limits.md" },
+    { "Preemptible Partitions" = "slurm/preempt.md" },
+    { "Job Arrays" = "slurm/job-arrays.md" },
+    { "Scratch Space" = "slurm/scratch-storage.md" },
+    { "VS Code" = "slurm/vscode.md" },
+  ] },
+  { "Data Management" = [
+    "data-management/index.md",
+    "data-management/file-systems.md",
+    { "File Permissions" = "data-management/file-permissions.md" },
+    { "File Transfer to CRCD" = [
+      "data-management/file-transfer-methods/index.md",
+      { "Globus" = "data-management/file-transfer-methods/globus.md" },
+      { "OneDrive (via Globus)" = "data-management/file-transfer-methods/globus-onedrive.md" },
+      { "OneDrive (command line)" = "data-management/file-transfer-methods/microsoft-onedrive.md" },
+      { "FileZilla" = "data-management/file-transfer-methods/filezilla.md" },
+    ] },
+  ] },
+  { "Applications" = [
+    "applications/software-list.md",
+    { "Coding" = [
+      { "VS Code" = "applications/coding/vscode.md" },
+    ] },
+    { "AI & Machine Learning" = [
+      { "Inference Servers" = "applications/ai-ml/inference-server.md" },
+      { "Model Servers" = [
+        { "vLLM" = "applications/ai-ml/vllm.md" },
+        { "SGLang" = "applications/ai-ml/sglang.md" },
+        { "llama.cpp" = "applications/ai-ml/llamacpp.md" },
+        { "Ollama" = "applications/ai-ml/ollama.md" },
+      ] },
+      { "Chat & Coding Clients" = [
+        { "Open WebUI" = "applications/ai-ml/open-webui.md" },
+        { "Chat UI" = "applications/ai-ml/chat-ui.md" },
+        { "Claude Code" = "applications/ai-ml/claude-code.md" },
+      ] },
+    ] },
+    "applications/application-environment.md",
+    "applications/basic-commands.md",
+    "applications/crc-wrappers.md",
+    "applications/compilers.md",
+    "applications/python.md",
+    "applications/cuda-q.md",
+    "applications/r+rstudio.md",
+    "applications/ondemand-rstudio-gpu.md",
+    "applications/singularity.md",
+    { "Licensed Software" = [
+      "applications/licensed-software/ansys.md",
+      "applications/licensed-software/comsol.md",
+      "applications/licensed-software/lumerical.md",
+      "applications/licensed-software/mathematica.md",
+      "applications/licensed-software/vasp.md",
+      { "MATLAB" = [
+        "applications/licensed-software/matlab/matlab.md",
+        "applications/licensed-software/matlab/matlab-remote-job-submission.md",
+      ] },
+    ] },
+  ] },
+  { "Bioinformatics Support" = [
+    "bioinformatics/bioinformaticsworkshops.md",
+    { "NGS Data Analysis" = [
+      "advanced-genomics-support/RNASeq-data-analysis.md",
+      "advanced-genomics-support/variant-calling.md",
+      "advanced-genomics-support/single-cell-rnaseq.md",
+      "bioinformatics/spatialtranscriptomics.md",
+      "advanced-genomics-support/ChipSeq-data-analysis.md",
+      "advanced-genomics-support/ATACSeq-data-analysis.md",
+      "bioinformatics/Methylation.md",
+      "advanced-genomics-support/cromwell-and-encode.md",
+      "advanced-genomics-support/genome-browser.md",
+      "advanced-genomics-support/clcbio-genomics-server.md",
+    ] },
+    "bioinformatics/nf-core-genomics-pipelines.md",
+    "bioinformatics/alphafold3.md",
+    "bioinformatics/fMRI.md",
+    "bioinformatics/EHR.md",
+    "bioinformatics/bioimage.md",
+    "bioinformatics/virtualgl.md",
+    "bioinformatics/copilot.md",
+  ] },
+  { "Code Optimization" = "code-optimization.md" },
+  { "Tips & Tricks" = [
+    "tips/persist-sessions.md",
+  ] },
+  { "Policies" = [
+    "policies/job-scheduling-policy.md",
+    "policies/hardware-investing-policy.md",
+    "policies/resource-descriptions-for-writing-proposals.md",
+  ] },
+  { "Investor Partitions" = [
+    "investor/cpace.md",
+    "investor/eschneider.md",
+    "investor/isenocak.md",
+    "investor/jmendoza-arenas.md",
+    "investor/lchong.md",
+    "investor/osiris.md",
+    "investor/pliu.md",
+    "investor/seyoungkim.md",
+    "investor/vcooper.md",
+  ] },
+  { "Citing CRCD" = "acknowledge-crc.md" },
+  { "Glossary" = "glossary.md" },
+  { "Common Problems" = "faq.md" },
+]
+
+# ----------------------------------------------------------------------------
+# Theme
+# ----------------------------------------------------------------------------
+[project.theme]
+# "classic" preserves the appearance of Material for MkDocs, which is what the
+# custom CSS in `extra_css` was written against. Switch to "modern" once the
+# custom styles have been reviewed.
+variant = "classic"
+logo = "_assets/img/Research_CRCD_I_WG_trimmed.png"
+favicon = "_assets/img/pitt-logo-nav_white.png"
+features = [
+  "content.code.annotate",
+  "content.code.copy",
+  "content.tooltips",
+  "navigation.footer",    # prev/next buttons - helps users walk Steps 1 -> 2 -> 3
+  "navigation.indexes",
+  "navigation.top",
+  "search.suggest",
+]
+
+[project.theme.icon]
+annotation = "material/alert-circle"
+
+[project.theme.palette]
+# "custom" defers to the CSS variables defined in _assets/css/pitt_colors.css
+primary = "custom"
+
+[project.theme.font]
+text = "Roboto"
+code = "Roboto Mono"
+
+# ----------------------------------------------------------------------------
+# Extra (homepage link and analytics)
+# ----------------------------------------------------------------------------
+[project.extra]
+homepage = "https://crc.pitt.edu"
+
+[project.extra.analytics]
+provider = "google"
+property = "G-M9R3HZF36E"
+
+[project.extra.analytics.feedback]
+title = "Was this page helpful?"
+
+[[project.extra.analytics.feedback.ratings]]
+icon = "material/emoticon-happy-outline"
+name = "This page was helpful"
+data = 1
+note = "Thanks for your feedback!"
+
+[[project.extra.analytics.feedback.ratings]]
+icon = "material/emoticon-sad-outline"
+name = "This page could be improved"
+data = 0
+note = 'Thanks for your feedback! Help us improve this page by creating an issue in our <a href="https://github.com/pitt-crc/user-manual/issues/new/?title=[Feedback]+{title}+-+{url}" target="_blank" rel="noopener">Github Repository</a>.'
+
+# ----------------------------------------------------------------------------
+# Plugins
+# ----------------------------------------------------------------------------
+[project.plugins.mkdocstrings]
+
+[project.plugins.mkdocs-video]
+is_video = true
+video_autoplay = true
+video_loop = true
+
+[project.plugins.redirects.redirect_maps]
+"data-management/globus-microsoft-onedrive.md" = "https://services.pitt.edu/TDClient/33/Portal/KB/ArticleDet?ID=823"
+"slurm/pbs-slurm.md" = "applications/basic-commands.md"
+"policies/slurm-limits.md" = "slurm/job-limits.md"
+"data-management/file-transfer-methods/globus-microsoft-onedrive.md" = "data-management/file-transfer-methods/globus-onedrive.md"
+"bioinformatics/ollama.md" = "applications/ai-ml/ollama.md"
+
+# ----------------------------------------------------------------------------
+# Markdown extensions
+#
+# Note: naming any extension here replaces Zensical's built-in default set.
+# ----------------------------------------------------------------------------
+[project.markdown_extensions.abbr]
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.def_list]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.tables]
+
+[project.markdown_extensions.toc]
+toc_depth = "2-3"
+permalink = true
+
+[project.markdown_extensions.pymdownx.emoji]
+emoji_index = "zensical.extensions.emoji.twemoji"
+emoji_generator = "zensical.extensions.emoji.to_svg"
+
+[project.markdown_extensions.pymdownx.caret]
+[project.markdown_extensions.pymdownx.critic]
+[project.markdown_extensions.pymdownx.mark]
+[project.markdown_extensions.pymdownx.keys]
+[project.markdown_extensions.pymdownx.tilde]
+[project.markdown_extensions.pymdownx.superfences]
+[project.markdown_extensions.pymdownx.details]
+
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
+
+[project.markdown_extensions.pymdownx.snippets]
+base_path = "docs/snippets"
+auto_append = ["includes/abbreviations.md"]
