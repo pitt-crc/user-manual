@@ -1,12 +1,17 @@
 # File Systems
 
+!!! tip "Use /vast for AI and data-intensive jobs"
+    Running AI training or other data-intensive workloads on /ix or /ix1 will degrade the performance of the clusters
+    for everyone. We will terminate jobs that do not follow recommended best practices and cause problems
+    for the user community.
+
 The CRCD provides several distinct file spaces, each serving a different purpose:
 
 | Path          | Purpose                          | Default Quota | Snapshots              |
 |---------------|----------------------------------|---------------|------------------------|
-| `/ihome`      | Home directories                 | 75 GB         | Daily, 8-day retention |
-| `/vast`       | High-performance project storage | 1 TB          | Daily, 8-day retention |
-| `/ix`, `/ix1` | Standard-tier project storage    | 5 TB          | 7-day retention        |
+| `/ihome`      | Home directories                 | 75 GB         | Daily, 60-day retention |
+| `/vast`       | High-performance project storage | 1 TB          | Daily, 7-day retention |
+| `/ix`, `/ix1` | Standard-tier project storage    | 5 TB          | Daily, 7-day retention        |
 
 ---
 
