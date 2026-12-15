@@ -1,4 +1,2 @@
-mkdocstrings
-mkdocs-material
-mkdocs-video
-mkdocs-redirects
+mkdocstrings==1.0.8
+zensical==0.1.6

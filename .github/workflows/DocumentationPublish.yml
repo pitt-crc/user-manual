@@ -27,11 +27,11 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Build HTML
-        run: mkdocs build
+        run: zensical build --clean --strict
 
       - name: Upload docs to artifact storage
         if: github.ref == 'refs/heads/main'
-        uses: actions/upload-pages-artifact@v3.0.1
+        uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
@@ -51,4 +51,4 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
