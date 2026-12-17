@@ -12,6 +12,37 @@ particularly data containing any of the 18 [**HIPAA identifiers**](https://www.h
 to authorized users on projects that are covered under an approved IRB application or data use agreement (DUA). The documentation below describes how to set up AVD for accessing the 
 CRCD SRE.
 
+^^**Cost**^^
+
+The CRCD SRE is a fee-based service. Usage is charged at the rates below, as listed in the
+[**CRCD Service Catalog**](https://www.crcd.pitt.edu/service-request-forms).
+
+| Resource | Cost   | Unit           |
+|----------|--------|----------------|
+| CPU      | $0.018 | per core-hour  |
+| GPU      | $0.73  | per card-hour  |
+| Storage  | $65    | per TB per year |
+
+^^**Prerequisites**^^
+
+Before you submit a request, please make sure you have the following:
+
+*   **An approved IRB application or data use agreement (DUA)** covering the project and the data you plan to bring into the SRE
+*   **Pitt usernames** for every member of the Research Team who needs access
+*   **One or more designated Data Managers** -- the Research Team members responsible for data security, who move data into the SRE
+(see [Data Ingress Method](#6-data-ingress-method)) and review and approve every request to move data out of it (see [Data Egress Method](#7-data-egress-method))
+*   **A funding source** to cover the usage charges listed above
+
+^^**Requesting Access**^^
+
+To start the onboarding process, submit the SRE Resource Request webform:
+
+[Submit an SRE Resource Request](https://services.pitt.edu/TDClient/33/Portal/Requests/Service/391/CRC-Secure-Research-Environment-SRE-Resource-Request/Request){ .md-button .md-button--primary }
+
+Once your request is approved and your project is provisioned, follow the steps below to connect to the SRE.
+If you have questions before submitting, please open a
+[**help ticket**](https://services.pitt.edu/TDClient/33/Portal/Requests/TicketRequests/NewForm?ID=yXkHi62rHa8_&RequestorType=Service).
+
 A schematic of the process is depicted below. The AVD is the user portal from which you can access the CRCD SRE login node (`login.res.crc.pitt.edu`) 
 or the Open OnDemand URL (`https://ondemand.res.crc.pitt.edu`).
 
