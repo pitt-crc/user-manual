@@ -21,7 +21,7 @@ We have deployed a local Muse Glimmer 30B large language model (LLM). This secti
 
     ---
 
-    To set up Jupyter AI in JupyterLab.
+    To set up VS Code Chat through Code Server.
 
     [:octicons-arrow-right-24: VS Code Chat through Code Server](codeserver_ai.md)
 
