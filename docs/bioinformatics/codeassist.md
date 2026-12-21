@@ -3,9 +3,9 @@ hide:
   - toc
 ---
 
-# Code Assist
+# Code Assistant
 
-TODO. description of the LLM server.
+We have deployed a local Muse Glimmer 30B large language model (LLM). This section provides instructions for connecting RStudio Server and Code Server on Open OnDemand to the model so you can use it as a code assistant.
 
 <div class="grid cards" markdown>
 
@@ -17,19 +17,13 @@ TODO. description of the LLM server.
 
     [:octicons-arrow-right-24: Posit Assistant in RStudio Server](posit.md)
 
--   :material-web:{ .lg .middle } __Jupyter AI in JupyterLab__
+-   :material-web:{ .lg .middle } __VS Code Chat through Code Server__
 
     ---
 
     To set up Jupyter AI in JupyterLab.
 
-    [:octicons-arrow-right-24: Jupyter AI in JupyterLab](jupyterai.md)
-
--   :material-monitor:{ .lg .middle } __Code Server__
-
-    ---
-
-    To connect to code assistant in Code Server
+    [:octicons-arrow-right-24: VS Code Chat through Code Server](codeserver_ai.md)
 
 
 </div>

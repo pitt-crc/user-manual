@@ -203,6 +203,7 @@ nav:
       - bioinformatics/bioimage.md
       - bioinformatics/virtualgl.md
       - bioinformatics/copilot.md
+      - bioinformatics/codeassist.md
   - Code Optimization: code-optimization.md
   - Tips & Tricks:
       - tips/persist-sessions.md
