@@ -3,9 +3,9 @@ hide:
   - toc
 ---
 
-# Code Assist
+# Code Assistant
 
-TODO. description of the LLM server.
+We have deployed a local Muse Glimmer 30B large language model (LLM). This section provides instructions for connecting RStudio Server and Code Server on Open OnDemand to the model so you can use it as a code assistant.
 
 <div class="grid cards" markdown>
 
