@@ -48,7 +48,6 @@ If you omit `--partition`, your job lands on the cluster's default tier
 
 | Old partition | Hardware | New partition |
 | ------------- | -------- | ------------- |
-| `smp` | turin, AMD EPYC 9755 (256-core) | `smp_6GB` |
 | `smp` | rome, AMD EPYC 7302 | `smp_8GB` |
 | `smp` | genoa, AMD EPYC 9374F | `smp_12GB` |
 | `high-mem` | 2 TB ice_lake, 1 TB naples (32 GB/core) | `smp_32GB` |
