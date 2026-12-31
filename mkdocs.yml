@@ -224,6 +224,14 @@ nav:
   - Citing CRCD: acknowledge-crc.md
   - Glossary: glossary.md
   - Common Problems: faq.md
+  - Archived (Deprecated):
+      - Compute Clusters:
+        - SMP: archived/hardware_profiles/smp.md
+        - HTC: archived/hardware_profiles/htc.md
+        - MPI: archived/hardware_profiles/mpi.md
+        - GPU: archived/hardware_profiles/gpu.md
+      - Slurm:
+        - archived/slurm/service-units.md
 
 not_in_nav: |
   getting-started/access_avd.md
