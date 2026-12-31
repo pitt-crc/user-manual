@@ -18,10 +18,13 @@ billing rate from the *maximum* of the weighted resources — not the sum — an
 total charge is that rate multiplied by the job's walltime:
 
 ```
-total SUs  ≈  max( cores × compute_weight,  memory_GiB × memory_weight,  GPUs × compute_weight )  ×  hours
+SUs per hour ≈ max( cores      × cpu_weight,
+                    memory_GiB × memory_weight,
+                    GPUs       × gpu_weight )
+total SUs    ≈ SUs per hour × hours
 ```
 
-On the SMP and HTC clusters every general-access tier uses a compute weight of
+On the SMP and HTC clusters every general-access tier uses a CPU weight of
 `1.0`, so a CPU job costs **one SU per core-hour as long as it stays within its
 partition's memory-per-core**. Only when a job requests *more* memory than a core's
 share does the memory term take over and raise the bill — which is usually a sign a
@@ -47,8 +50,6 @@ higher-memory tier is the better fit.
 For the exact charge on a *finished* job, use `crc-seff` or `crc-job-stats`
 (see [Checking a job's cost](#checking-a-jobs-cost)) rather than estimating.
 
---8<-- "../hardware_profiles/memory-units.md"
-
 !!! note "GPU billing is per card, but host CPU and memory still count"
     On the GPU cluster each partition's **GPU weight** is the primary charge — 1 per
     card for L40S and A100-40GB, 2 for RTX PRO 6000 and A100-80GB, 4 for H200. The CPU
@@ -58,6 +59,8 @@ For the exact charge on a *finished* job, use `crc-seff` or `crc-job-stats`
     node's worth of cores or memory is billed for what it denies others — up to the
     whole node. Request cores/memory in proportion to the cards you use and you pay the
     card weight.
+
+!!! tip "Zero-cost `preempt` partitions"
     Every cluster's `preempt` partition has billing weights of `0` — jobs there
     cost no SUs, but are preemptible. See
     [**Preemptible Partitions**](preempt.md).
@@ -269,7 +272,6 @@ an allocation runs low or expires, submit a new
     These billing weights tell you what a job *costs*; to turn them into a defensible
     Service Unit request, benchmark a representative run and extrapolate to your full
     project. See [Benchmarking for Allocations](benchmarking.md).
-```
 
 !!! note "Cost is not the same as limits"
     Billing weights determine what a job *costs*. Separately, your group has
