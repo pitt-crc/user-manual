@@ -1,4 +1,4 @@
-# Service Units
+# Service Units (After Jan 6, 2027 Maintenance)
 
 A **service unit (SU)** is roughly one core-hour of computing. Jobs draw SUs from
 your research group's allocation, based on the resources allocated to the job and

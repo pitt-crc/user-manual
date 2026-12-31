@@ -6,7 +6,7 @@ tags:
   - User Manual
 ---
 
-# SMP Cluster
+# SMP Cluster (After Jan 6, 2027 Maintenance)
 
 The SMP cluster is designed for workloads that run on a single server using shared memory parallelism. Each node provides
 multiple CPU cores with access to a common memory space, making the cluster well suited for multithreaded applications,

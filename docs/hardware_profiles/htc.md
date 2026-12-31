@@ -6,7 +6,7 @@ tags:
   - User Manual
 ---
 
-# HTC Cluster
+# HTC Cluster (After Jan 6, 2027 Maintenance)
 
 The HTC cluster is designed for data-intensive health science workflows such as genomics and neuroimaging. Jobs run on
 single nodes and are well suited for high-throughput pipelines that process many independent tasks in parallel.

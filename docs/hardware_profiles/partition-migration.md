@@ -5,7 +5,7 @@ tags:
   - User Manual
 ---
 
-# Partition Name Changes
+# Partition Name Changes (After Jan 6, 2027 Maintenance)
 
 The SMP and HTC clusters have moved to partitions named by **memory per core**.
 Instead of a few broad partitions (`smp`, `high-mem`, `htc`), each cluster now has a
